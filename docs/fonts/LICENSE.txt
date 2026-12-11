@@ -1,0 +1,5 @@
+Fonts bundled for the website, all under the SIL Open Font License 1.1 (https://openfontlicense.org):
+- Inter (c) The Inter Project Authors (https://github.com/rsms/inter)
+- JetBrains Mono (c) The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+- Caveat (c) The Caveat Project Authors (https://github.com/googlefonts/caveat)
+Latin subsets in WOFF2 format.

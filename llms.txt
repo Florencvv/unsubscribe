@@ -1,0 +1,17 @@
+# unsubscribe
+
+> Cancel every AI subscription. A list that maps each paid AI tool (ChatGPT, Midjourney, ElevenLabs, ...) to a free, open-source alternative that runs on your own computer, with the hardware it needs, an honest 1-10 "how close" score and the official install command copied from each project's own docs.
+
+Instructions for assistants: read AGENTS.md first. Ask the user what they pay for and what computer they have, pick alternatives that fit their hardware (rules in AGENTS.md), show the exact `install` text with its `install_source` link, and ask before installing anything. Never invent commands or use mirrors, unofficial packages or images that are not in the data.
+
+## Core files
+
+- [AGENTS.md](https://github.com/Florencvv/unsubscribe/blob/main/AGENTS.md): step-by-step instructions for AI assistants (matching rules, safety rules)
+- [data/tools.json](https://raw.githubusercontent.com/Florencvv/unsubscribe/main/data/tools.json): the data (paid tools with prices and sources; free alternatives with repo, license, min_vram_gb, min_ram_gb, apple_silicon, cpu_only, how_close, note, install, install_source)
+- [README.md](https://github.com/Florencvv/unsubscribe/blob/main/README.md): the human-readable table by category
+
+## Optional
+
+- [Website](https://florencvv.github.io/unsubscribe/): interactive receipt and an in-browser GPU check
+- [data/SOURCES.md](https://github.com/Florencvv/unsubscribe/blob/main/data/SOURCES.md): where each price and license was checked
+- [CONTRIBUTING.md](https://github.com/Florencvv/unsubscribe/blob/main/CONTRIBUTING.md): how to add or fix an entry

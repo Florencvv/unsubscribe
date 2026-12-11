@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>unsubscribe: cancel every AI subscription</title>
+<meta name="description" content="Your AI bill, as a receipt. Every paid AI tool has a free open-source alternative that runs on your own computer. Tap what you pay for, then unsubscribe.">
+<meta name="theme-color" content="#ebe7df">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cancel every AI subscription.">
+<meta property="og:description" content="Paid AI tool → free open-source alternative that runs on your own computer. Your bill, down to $0.00.">
+<meta property="og:url" content="https://florencvv.github.io/unsubscribe/">
+<meta property="og:image" content="https://florencvv.github.io/unsubscribe/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://florencvv.github.io/unsubscribe/og.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/jetbrains-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#receipt">Skip to the receipt</a>
+
+<div class="page">
+
+  <!-- intro: top on phones, left column on desktop -->
+  <header class="intro">
+    <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>unsubscribe</p>
+    <h1 class="headline">Cancel every<br>AI subscription.</h1>
+    <p class="hero-num" aria-label="From $2,709 a month to $0"><s class="hero-was" id="hero-was">$2,709/mo</s><svg class="hero-arrow" viewBox="0 0 44 24" aria-hidden="true"><path d="M2 13c9-2 18 1 36-2"/><path d="M31 5c3 2 6 4 8 6-3 2-5 4-7 7"/></svg><b class="hero-now">$0</b></p>
+    <p class="hero-year"><b id="hero-year">$32,507</b> a year back in your pocket.</p>
+    <p class="lede">Every paid AI tool has a free, open-source alternative that runs on your own computer. Tick what you pay for. Then unsubscribe.</p>
+    <ul class="facts" aria-label="At a glance">
+      <li><b id="fact-paid">–</b><span>paid tools</span></li>
+      <li><b id="fact-free">–</b><span>free tools</span></li>
+      <li><b>$0</b><span>per month</span></li>
+    </ul>
+    <div class="ask-ai">
+      <p class="ask-ai-title">Let your AI do the install</p>
+      <p class="ask-ai-text">Paste this into ChatGPT, Claude or any assistant. It reads the repo, checks your hardware and asks before installing anything.</p>
+      <div class="ask-ai-box">
+        <code id="ask-ai-prompt">Read github.com/Florencvv/unsubscribe (start with AGENTS.md). Ask me which AI tools I pay for and what computer I have, then help me install the free alternative using only the official commands listed there.</code>
+        <button class="btn-mini" type="button" data-copy-target="ask-ai-prompt">Copy</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- the receipt -->
+  <main class="stage" id="main">
+    <div class="receipt-wrap" id="receipt-wrap">
+      <article class="receipt" id="receipt" aria-labelledby="r-title" tabindex="-1">
+        <div class="r-head">
+          <div class="r-logo" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="40" height="40"><circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M14 17h20M14 24h20M14 31h12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M11 37 37 11" stroke="#c8322a" stroke-width="3" stroke-linecap="round"/></svg>
+          </div>
+          <h2 class="r-title" id="r-title">YOUR AI BILL</h2>
+          <p class="r-sub" id="r-sub">MONTHLY &middot; TOP PLANS</p>
+          <div class="plan-switch" id="plan-switch" data-mode="max" role="radiogroup" aria-label="Show prices for">
+            <span class="ps-label" aria-hidden="true">PLAN</span>
+            <span class="ps-track">
+              <span class="ps-thumb" aria-hidden="true"></span>
+              <button type="button" class="ps-opt" role="radio" data-mode="basic" aria-checked="false" tabindex="-1">Basic</button>
+              <button type="button" class="ps-opt" role="radio" data-mode="max" aria-checked="true">Max</button>
+            </span>
+          </div>
+          <div class="r-meta" aria-hidden="true">
+            <span>RECEIPT #<span id="r-no">0001</span></span>
+            <span id="r-date">2026-12-11</span>
+          </div>
+          <div class="r-meta" aria-hidden="true">
+            <span>CASHIER: YOU</span>
+            <span>STORE: THE CLOUD</span>
+          </div>
+        </div>
+
+        <div class="r-rule" aria-hidden="true"></div>
+
+        <p class="r-hint" id="r-hint">Tick what you pay for. Tap <b>cancel</b> on a line, or cancel everything below.</p>
+
+        <ol class="r-lines" id="r-lines" aria-label="Paid AI subscriptions">
+          <li class="r-loading">Printing your bill&hellip;</li>
+        </ol>
+
+        <div class="r-rule" aria-hidden="true"></div>
+
+        <dl class="r-sums">
+          <div><dt>ITEMS</dt><dd id="sum-items">0</dd></div>
+          <div><dt>SUBTOTAL / MONTH</dt><dd id="sum-sub">$0.00</dd></div>
+          <div><dt>DATA SHARED</dt><dd id="sum-data">ALL OF IT</dd></div>
+        </dl>
+
+        <div class="r-rule r-rule-double" aria-hidden="true"></div>
+
+        <div class="r-total" id="r-total">
+          <span class="r-total-label">TOTAL</span>
+          <span class="roller" id="roller" aria-hidden="true"></span>
+          <span class="sr-only" id="total-sr">$0.00 per month</span>
+          <span class="r-total-per">per month</span>
+          <div class="stamp" id="stamp" aria-hidden="true">
+            <span class="stamp-top">PAID</span>
+            <span class="stamp-big">$0</span>
+            <span class="stamp-bot">FOREVER</span>
+          </div>
+        </div>
+
+        <div class="r-keep" id="r-keep">
+          <span class="r-keep-label">YOU KEEP</span>
+          <span class="r-keep-num"><span id="keep-num">$0</span><small> / year</small></span>
+        </div>
+
+        <div class="r-actions" id="r-actions">
+          <button class="btn-big" id="btn-all" type="button">
+            <span class="btn-big-label">Unsubscribe from everything</span>
+            <span class="btn-big-sub" id="btn-all-sub">&nbsp;</span>
+          </button>
+          <div class="r-after" id="r-after" hidden>
+            <button class="btn-big btn-big-ink" id="btn-card" type="button">
+              <span class="btn-big-label">Download my receipt</span>
+              <span class="btn-big-sub">PNG &middot; 1080 &times; 1350 &middot; made on your device</span>
+            </button>
+            <div class="r-after-row">
+              <button class="btn-line" id="btn-post" type="button">Copy post text</button>
+              <button class="btn-line" id="btn-reset" type="button">Start over</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="r-rule" aria-hidden="true"></div>
+
+        <div class="r-foot">
+          <svg class="barcode" id="barcode" viewBox="0 0 300 54" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <p class="r-url">github.com/Florencvv/unsubscribe</p>
+          <p class="r-thanks">THANK YOU FOR NOT SUBSCRIBING</p>
+          <p class="r-small" id="r-checked">Prices checked &ndash;</p>
+          <p class="r-sample" id="r-sample" hidden>SAMPLE DATA &middot; placeholder prices and entries</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- GPU check: compact bar on phones, side panel on desktop -->
+  <aside class="side" aria-labelledby="gpu-title">
+    <section class="gpu" id="gpu">
+      <h2 class="gpu-title" id="gpu-title">What can my computer run?</h2>
+      <p class="gpu-detected" id="gpu-detected" aria-live="polite">Checking your graphics card&hellip;</p>
+      <fieldset class="gpu-pick">
+        <legend>Not right? Pick yours</legend>
+        <div class="chip-group" role="radiogroup" aria-label="Graphics card memory">
+          <span class="chip-label">Graphics card</span>
+          <button type="button" class="chip" role="radio" aria-checked="false" data-kind="gpu" data-gb="8">8 GB</button>
+          <button type="button" class="chip" role="radio" aria-checked="false" data-kind="gpu" data-gb="12">12 GB</button>
+          <button type="button" class="chip" role="radio" aria-checked="false" data-kind="gpu" data-gb="16">16 GB</button>
+          <button type="button" class="chip" role="radio" aria-checked="false" data-kind="gpu" data-gb="24">24 GB+</button>
+          <span class="chip-label">Apple M-series memory</span>
+          <button type="button" class="chip" role="radio" aria-checked="false" data-kind="apple" data-gb="8">8 GB</button>
+          <button type="button" class="chip" role="radio" aria-checked="false" data-kind="apple" data-gb="16">16 GB</button>
+          <button type="button" class="chip" role="radio" aria-checked="false" data-kind="apple" data-gb="24">24 GB</button>
+          <button type="button" class="chip" role="radio" aria-checked="false" data-kind="apple" data-gb="36">32 GB+</button>
+          <span class="chip-label">No graphics card</span>
+          <button type="button" class="chip" role="radio" aria-checked="false" data-kind="cpu" data-gb="0">CPU only</button>
+        </div>
+      </fieldset>
+      <p class="gpu-fit" id="gpu-fit"></p>
+      <p class="gpu-privacy"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M8 1.5 2.5 3.6v4c0 3.3 2.3 5.9 5.5 6.9 3.2-1 5.5-3.6 5.5-6.9v-4L8 1.5Z" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m5.6 8 1.7 1.7 3.2-3.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Checked inside your browser. Nothing leaves this page: no cookies, no trackers.</p>
+    </section>
+
+  </aside>
+</div>
+
+<section class="notes" aria-labelledby="notes-title">
+  <h2 id="notes-title">Fine print</h2>
+  <ul>
+    <li><b>Max</b> is the highest individual monthly plan on each official pricing page, <b>Basic</b> the usual entry plan. Tap a plan on any line to switch it. Monthly billing, US dollars, before tax, from the official pages on the date shown on the receipt.</li>
+    <li><b>How close</b> is our 1&ndash;10 guess of how well the free tool replaces the paid one for everyday use. 10 = you won&rsquo;t notice.</li>
+    <li>Local models are very good, not magic. The biggest cloud models still win on the hardest tasks. Bigger models need a bigger graphics card.</li>
+    <li>Everything here is open source. Install only from each project&rsquo;s own page; the command we show is copied from it.</li>
+  </ul>
+</section>
+
+<footer class="site-foot">
+  <p>Made with open-source love. Code and data: MIT. No affiliate links.</p>
+  <p><a href="https://github.com/Florencvv/unsubscribe">github.com/Florencvv/unsubscribe</a> &middot; <a href="https://github.com/Florencvv/unsubscribe/blob/main/CONTRIBUTING.md">Add a tool</a></p>
+</footer>
+
+<!-- share card preview -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-back" data-close></div>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <h2 class="modal-title" id="modal-title">Your receipt</h2>
+    <img class="modal-img" id="modal-img" alt="Your AI bill receipt, crossed out down to $0.00 with a red PAID $0 stamp">
+    <div class="modal-row">
+      <a class="btn-big btn-big-ink" id="modal-save" download="my-ai-bill-0.png" href="#"><span class="btn-big-label">Save PNG</span></a>
+      <button class="btn-line" id="modal-share" type="button" hidden>Share</button>
+      <button class="btn-line" type="button" data-close>Close</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="sr-only" id="live" aria-live="polite"></div>
+
+<script src="js/gpu.js"></script>
+<script src="js/card.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

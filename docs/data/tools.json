@@ -1,0 +1,708 @@
+{
+  "updated": "2026-12-11",
+  "currency": "USD",
+  "notes": "Prices = most common individual plan, monthly billing, US list price before tax, no promos. how_close is an honest 1-10 vs the paid tool (10 = same result). min_vram_gb = realistic minimum GPU memory for a usable result (0 = no GPU needed); min_ram_gb = system RAM (or Apple unified memory). cpu_only = can run usefully without any GPU. Values marked 'estimate' in the note are our judgement, not a project claim.",
+  "categories": [
+    {
+      "id": "chat",
+      "title": "Chat assistant"
+    },
+    {
+      "id": "search",
+      "title": "AI search / research"
+    },
+    {
+      "id": "coding",
+      "title": "Coding assistant"
+    },
+    {
+      "id": "image",
+      "title": "Image generation"
+    },
+    {
+      "id": "upscale",
+      "title": "Image upscale / enhance"
+    },
+    {
+      "id": "background",
+      "title": "Background removal / photo editing"
+    },
+    {
+      "id": "video",
+      "title": "Video generation"
+    },
+    {
+      "id": "voice",
+      "title": "Voice: text-to-speech + cloning"
+    },
+    {
+      "id": "music",
+      "title": "Music generation"
+    },
+    {
+      "id": "transcription",
+      "title": "Transcription / meeting notes"
+    },
+    {
+      "id": "writing",
+      "title": "Writing / grammar"
+    },
+    {
+      "id": "editing",
+      "title": "Video & podcast editing"
+    }
+  ],
+  "paid": [
+    {
+      "id": "chatgpt-plus",
+      "name": "ChatGPT",
+      "plan": "Plus",
+      "usd_month": 20,
+      "category": "chat",
+      "price_source": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+      "price_checked": "2026-12-11",
+      "price_verified": true,
+      "price_note": "Official OpenAI help center: 'for $20/month'. chatgpt.com/pricing renders amounts client-side only.",
+      "plan_top": "Pro 500",
+      "usd_month_top": 500,
+      "top_source": "https://help.openai.com/en/articles/9793128-what-is-chatgpt-pro",
+      "top_checked": "2026-12-11",
+      "top_verified": true,
+      "top_note": "Official help center table: Pro 100 $100, Pro 200 $200, Pro 500 $500 per month."
+    },
+    {
+      "id": "google-ai-pro",
+      "name": "Google AI Pro (Gemini)",
+      "plan": "AI Pro",
+      "usd_month": 19.99,
+      "category": "chat",
+      "price_source": "https://gemini.google/subscriptions/?hl=en",
+      "price_checked": "2026-12-11",
+      "price_verified": true,
+      "price_note": "Official Gemini subscriptions page: '$19.99 per month'.",
+      "plan_top": "AI Ultra 20x",
+      "usd_month_top": 199.99,
+      "top_source": "https://gemini.google/subscriptions/?hl=en",
+      "top_checked": "2026-12-11",
+      "top_verified": true,
+      "top_note": "Official page: Ultra 5x $99.99/mo, Ultra 20x $199.99/mo."
+    },
+    {
+      "id": "perplexity-pro",
+      "name": "Perplexity",
+      "plan": "Pro",
+      "usd_month": 20,
+      "category": "search",
+      "price_source": "https://www.perplexity.ai/hub/blog/ai-costs",
+      "price_checked": "2026-12-11",
+      "price_verified": true,
+      "price_note": "Official Perplexity blog table ('Pro: $20 a month', prices in USD as of October 2026). perplexity.ai/pro renders the price client-side only.",
+      "plan_top": "Max",
+      "usd_month_top": 200,
+      "top_source": "https://www.perplexity.ai/hub/blog/ai-costs",
+      "top_checked": "2026-12-11",
+      "top_verified": true,
+      "top_note": "Official Perplexity blog table (USD as of October 2026): 'Max: $200/month'."
+    },
+    {
+      "id": "github-copilot-pro",
+      "name": "GitHub Copilot",
+      "plan": "Pro",
+      "usd_month": 10,
+      "category": "coding",
+      "price_source": "https://github.com/features/copilot/plans",
+      "price_checked": "2026-12-11",
+      "price_verified": true,
+      "price_note": "Official plans page: Pro $10 per user / month.",
+      "plan_top": "Max",
+      "usd_month_top": 100,
+      "top_source": "https://github.com/features/copilot/plans",
+      "top_checked": "2026-12-11",
+      "top_verified": true,
+      "top_note": "Official plans page, individual plans: Pro+ $39, Max $100 per user/month."
+    },
+    {
+      "id": "midjourney",
+      "name": "Midjourney",
+      "plan": "Standard",
+      "usd_month": 30,
+      "category": "image",
+      "price_source": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+      "price_checked": "2026-12-11",
+      "price_verified": true,
+      "price_note": "Checked by hand on the official plans table, 2026-12-11 (Basic $10, Standard $30, Pro $60, Mega $120).",
+      "plan_top": "Mega",
+      "usd_month_top": 120,
+      "top_source": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+      "top_checked": "2026-12-11",
+      "top_verified": true,
+      "top_note": "Checked by hand on the official plans table, 2026-12-11."
+    },
+    {
+      "id": "krea",
+      "name": "Krea",
+      "plan": "Basic",
+      "usd_month": 9,
+      "category": "image",
+      "price_source": "https://www.krea.ai/pricing",
+      "price_checked": "2026-12-11",
+      "price_verified": true,
+      "price_note": "Official pricing page: 'Basic: $9 per month billed monthly, or $5.25 per month billed yearly'.",
+      "plan_top": "Max 100k",
+      "usd_month_top": 165,
+      "top_source": "https://www.krea.ai/pricing",
+      "top_checked": "2026-12-11",
+      "top_verified": true,
+      "top_note": "Official page: 'Max 100k: $165 per month billed monthly' (highest individual Max tier; Business tiers are team plans)."
+    },
+    {
+      "id": "topaz-gigapixel",
+      "name": "Topaz Gigapixel",
+      "plan": "Personal",
+      "usd_month": 29,
+      "category": "upscale",
+      "price_source": "https://www.topazlabs.com/pricing",
+      "price_checked": "2026-12-11",
+      "price_verified": true,
+      "price_note": "Official pricing page offer 'Topaz Gigapixel Personal Monthly' = $29 ($19/mo with annual commitment).",
+      "plan_top": "Topaz Studio (all apps)",
+      "usd_month_top": 79,
+      "top_source": "https://www.topazlabs.com/pricing",
+      "top_checked": "2026-12-11",
+      "top_verified": true,
+      "top_note": "Official page shows 'Topaz Studio $79/mo Cancel anytime' (page structured data says $69 for 'Studio Personal Monthly'; visible $79 used). Studio Pro $79/mo needs an annual commitment."
+    },
+    {
+      "id": "photoroom",
+      "name": "Photoroom",
+      "plan": "Pro",
+      "usd_month": 12.99,
+      "category": "background",
+      "price_source": "https://www.photoroom.com/pricing",
+      "price_checked": "2026-12-11",
+      "price_verified": true,
+      "price_note": "Official pricing page structured data: offer 'Pro (monthly)' price 12.99 USD (yearly $89.99). Took this slot because remove.bg now redirects to Canva (sunsetting).",
+      "plan_top": "Ultra",
+      "usd_month_top": 99,
+      "top_source": "https://www.photoroom.com/pricing",
+      "top_checked": "2026-12-11",
+      "top_verified": true,
+      "top_note": "Official page structured data: 'Ultra (monthly)' 99.00 USD."
+    },
+    {
+      "id": "runway",
+      "name": "Runway",
+      "plan": "Standard",
+      "usd_month": 15,
+      "category": "video",
+      "price_source": "https://runway.com/pricing",
+      "price_checked": "2026-12-11",
+      "price_verified": true,
+      "price_note": "Official pricing page: Standard $15/month monthly, $12/month billed annually.",
+      "plan_top": "Max",
+      "usd_month_top": 95,
+      "top_source": "https://runway.com/pricing",
+      "top_checked": "2026-12-11",
+      "top_verified": true,
+      "top_note": "Official page: Max $95/month monthly ($76 annual). No 'Unlimited' plan is listed now."
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "plan": "Creator",
+      "usd_month": 22,
+      "category": "voice",
+      "price_source": "https://elevenlabs.io/pricing",
+      "price_checked": "2026-12-11",
+      "price_verified": true,
+      "price_note": "Checked by hand on the official pricing page, 2026-12-11 (first month promo $11).",
+      "plan_top": "Pro",
+      "usd_month_top": 99,
+      "top_source": "https://elevenlabs.io/pricing",
+      "top_checked": "2026-12-11",
+      "top_verified": true,
+      "top_note": "Checked by hand on the official pricing page, 2026-12-11. Scale ($299, 3 seats) and Business are team plans."
+    },
+    {
+      "id": "suno",
+      "name": "Suno",
+      "plan": "Pro",
+      "usd_month": 10,
+      "category": "music",
+      "price_source": "https://suno.com/pricing",
+      "price_checked": "2026-12-11",
+      "price_verified": true,
+      "price_note": "Official pricing page: Pro $10/month monthly, $8/month billed yearly ($96/year).",
+      "plan_top": "Platinum",
+      "usd_month_top": 120,
+      "top_source": "https://suno.com/pricing",
+      "top_checked": "2026-12-11",
+      "top_verified": true,
+      "top_note": "Official page: Platinum $120/month monthly ($100 yearly). Premier is $30."
+    },
+    {
+      "id": "otter",
+      "name": "Otter.ai",
+      "plan": "Pro",
+      "usd_month": 16.99,
+      "category": "transcription",
+      "price_source": "https://otter.ai/pricing",
+      "price_checked": "2026-12-11",
+      "price_verified": true,
+      "price_note": "Official pricing page: Pro $16.99 per user/month monthly ($8.33 annual). Page also shows a temporary 50% promo ($8.49); list price used.",
+      "plan_top": "Pro",
+      "usd_month_top": 16.99,
+      "top_source": "https://otter.ai/pricing",
+      "top_checked": "2026-12-11",
+      "top_verified": true,
+      "top_note": "Pro is the plan the official page describes for individuals; Business ($30/user) is 'For medium-sized teams'."
+    },
+    {
+      "id": "grammarly",
+      "name": "Grammarly",
+      "plan": "Pro",
+      "usd_month": 30,
+      "category": "writing",
+      "price_source": "https://support.grammarly.com/hc/en-us/articles/115000090011",
+      "price_checked": "2026-12-11",
+      "price_verified": true,
+      "price_note": "Official Grammarly support article: 'Monthly subscription: $30 USD/member/month'. grammarly.com/plans showed EUR for our region.",
+      "plan_top": "Pro",
+      "usd_month_top": 30,
+      "top_source": "https://support.grammarly.com/hc/en-us/articles/115000090011",
+      "top_checked": "2026-12-11",
+      "top_verified": true,
+      "top_note": "Pro is Grammarly's only paid individual plan (Enterprise is contact sales)."
+    },
+    {
+      "id": "descript",
+      "name": "Descript",
+      "plan": "Hobbyist",
+      "usd_month": 24,
+      "category": "editing",
+      "price_source": "https://www.descript.com/pricing",
+      "price_checked": "2026-12-11",
+      "price_verified": true,
+      "price_note": "Official pricing page: Hobbyist $24 per person/month monthly, $16 billed annually.",
+      "plan_top": "Business",
+      "usd_month_top": 65,
+      "top_source": "https://www.descript.com/pricing",
+      "top_checked": "2026-12-11",
+      "top_verified": true,
+      "top_note": "Official page: Business $65 per person/month monthly; up to 5 seats, no stated minimum (Creator $35)."
+    },
+    {
+      "id": "higgsfield",
+      "name": "Higgsfield",
+      "plan": "Starter",
+      "usd_month": 19,
+      "category": "video",
+      "price_source": "https://higgsfield.ai/pricing.md",
+      "price_checked": "2026-12-11",
+      "price_verified": true,
+      "price_note": "Official pricing in Markdown (linked from higgsfield.ai/pricing): Starter $19/mo monthly.",
+      "plan_top": "Ultra (9,000 credits)",
+      "usd_month_top": 375,
+      "top_source": "https://higgsfield.ai/pricing.md",
+      "top_checked": "2026-12-11",
+      "top_verified": true,
+      "top_note": "Official: '$229 first month, then $375/mo' monthly; list price used."
+    },
+    {
+      "id": "luma",
+      "name": "Luma Dream Machine",
+      "plan": "Plus",
+      "usd_month": 30,
+      "category": "video",
+      "price_source": "https://lumalabs.ai/pricing",
+      "price_checked": "2026-12-11",
+      "price_verified": true,
+      "price_note": "Official page: Plus $30/month monthly ($25 yearly).",
+      "plan_top": "Ultra",
+      "usd_month_top": 300,
+      "top_source": "https://lumalabs.ai/pricing",
+      "top_checked": "2026-12-11",
+      "top_verified": true,
+      "top_note": "Official page: Ultra $300/month monthly ($250 yearly)."
+    },
+    {
+      "id": "pika",
+      "name": "Pika",
+      "plan": "Starter",
+      "usd_month": 10,
+      "category": "video",
+      "price_source": "https://pika.art/pricing",
+      "price_checked": "2026-12-11",
+      "price_verified": true,
+      "price_note": "Official page: Starter $10/month monthly ($8 annual).",
+      "plan_top": "Fancy",
+      "usd_month_top": 95,
+      "top_source": "https://pika.art/pricing",
+      "top_checked": "2026-12-11",
+      "top_verified": true,
+      "top_note": "Official page says 'from $95/month billed monthly'; it is a starting price, higher credit options are not listed."
+    },
+    {
+      "id": "adobe-firefly",
+      "name": "Adobe Firefly",
+      "plan": "Standard",
+      "usd_month": 9.99,
+      "category": "image",
+      "price_source": "https://www.adobe.com/products/firefly/plans.html",
+      "price_checked": "2026-12-11",
+      "price_verified": true,
+      "price_note": "Official plans page: Firefly Standard US$9.99/mo.",
+      "plan_top": "Pro Plus",
+      "usd_month_top": 49.99,
+      "top_source": "https://www.adobe.com/products/firefly/plans.html",
+      "top_checked": "2026-12-11",
+      "top_verified": true,
+      "top_note": "Official plans page: Firefly Pro Plus US$49.99/mo (Pro $19.99)."
+    }
+  ],
+  "free": [
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "replaces": [
+        "chatgpt-plus",
+        "google-ai-pro"
+      ],
+      "category": "chat",
+      "repo": "ollama/ollama",
+      "license": "MIT",
+      "min_vram_gb": 0,
+      "min_ram_gb": 16,
+      "apple_silicon": true,
+      "cpu_only": true,
+      "how_close": 6,
+      "note": "Runs open-weight models (gpt-oss, Qwen, Gemma) on your machine; gpt-oss-20b needs about 16 GB memory. Good for everyday writing and Q&A, but clearly weaker than the frontier models in ChatGPT/Gemini on hard reasoning, and no built-in web search, voice or image tools. Use local models (Ollama also sells an optional cloud).",
+      "install": "macOS/Linux: curl -fsSL https://ollama.com/install.sh | sh  |  Windows: irm https://ollama.com/install.ps1 | iex  |  then: ollama run gpt-oss:20b",
+      "install_source": "https://github.com/ollama/ollama#download"
+    },
+    {
+      "id": "jan",
+      "name": "Jan",
+      "replaces": [
+        "chatgpt-plus",
+        "google-ai-pro"
+      ],
+      "category": "chat",
+      "repo": "janhq/jan",
+      "license": "Apache-2.0",
+      "min_vram_gb": 0,
+      "min_ram_gb": 8,
+      "apple_silicon": true,
+      "cpu_only": true,
+      "how_close": 6,
+      "note": "ChatGPT-style desktop app that downloads and runs open models offline (MLX engine on Apple Silicon). Easiest no-terminal start; same honest limit: local models trail frontier paid models. 8 GB RAM only fits small 3-4B models (estimate).",
+      "install": "Download the app for Windows, macOS or Linux from https://jan.ai/ (or GitHub Releases)",
+      "install_source": "https://github.com/janhq/jan#installation"
+    },
+    {
+      "id": "vane",
+      "name": "Vane (formerly Perplexica)",
+      "replaces": [
+        "perplexity-pro"
+      ],
+      "category": "search",
+      "repo": "ItzCrazyKns/Vane",
+      "license": "MIT",
+      "min_vram_gb": 0,
+      "min_ram_gb": 16,
+      "apple_silicon": true,
+      "cpu_only": true,
+      "how_close": 6,
+      "note": "Self-hosted AI answer engine with cited sources, built on SearXNG; pair it with a local Ollama model. Answers are only as good as the local model, so less polished than Perplexity Pro and no deep-research agents. Needs Docker. RAM figure is for a ~20B local model (estimate).",
+      "install": "docker run -d -p 3000:3000 -v vane-data:/home/vane/data --name vane itzcrazykns1337/vane:latest  (then open http://localhost:3000 and point it at Ollama)",
+      "install_source": "https://github.com/ItzCrazyKns/Vane#installation"
+    },
+    {
+      "id": "cline",
+      "name": "Cline",
+      "replaces": [
+        "github-copilot-pro"
+      ],
+      "category": "coding",
+      "repo": "cline/cline",
+      "license": "Apache-2.0",
+      "min_vram_gb": 16,
+      "min_ram_gb": 32,
+      "apple_silicon": true,
+      "cpu_only": false,
+      "how_close": 5,
+      "note": "Open-source coding agent for VS Code/JetBrains/terminal that can use local models through Ollama or LM Studio. Honest: local coding models (Qwen3-Coder, Devstral) handle small edits well but are well behind frontier models on big multi-file tasks, and are slower. 16 GB VRAM or a 32 GB Mac is a realistic floor (estimate).",
+      "install": "VS Code: install 'Cline' (saoudrizwan.claude-dev) from the VS Marketplace  |  CLI: npm i -g cline  |  then pick Ollama / LM Studio as provider",
+      "install_source": "https://github.com/cline/cline"
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "replaces": [
+        "github-copilot-pro"
+      ],
+      "category": "coding",
+      "repo": "anomalyco/opencode",
+      "license": "MIT",
+      "min_vram_gb": 16,
+      "min_ram_gb": 32,
+      "apple_silicon": true,
+      "cpu_only": false,
+      "how_close": 5,
+      "note": "Very popular open-source terminal coding agent (desktop app in beta) that works with local models via Ollama. Same honest gap as Cline: fine for routine work, not a match for frontier models on hard problems. Hardware figure is an estimate for a useful local coding model.",
+      "install": "curl -fsSL https://opencode.ai/v2/install | bash  |  or: npm i -g @opencode/cli@latest  |  desktop app: https://opencode.ai/download",
+      "install_source": "https://github.com/anomalyco/opencode#installation"
+    },
+    {
+      "id": "comfyui",
+      "name": "ComfyUI",
+      "replaces": [
+        "midjourney",
+        "krea",
+        "runway",
+        "topaz-gigapixel",
+        "higgsfield",
+        "luma",
+        "pika",
+        "adobe-firefly"
+      ],
+      "category": "image",
+      "repo": "Comfy-Org/ComfyUI",
+      "license": "GPL-3.0",
+      "min_vram_gb": 8,
+      "min_ram_gb": 16,
+      "apple_silicon": true,
+      "cpu_only": false,
+      "how_close": 7,
+      "note": "The standard local engine for open image and video models (FLUX, Qwen-Image, Z-Image, SDXL, Wan, LTX) with ready-made templates. Quality is close to Midjourney with the best open models, but MJ is faster to great-looking results and has no learning curve. Project claims 4 GB VRAM + 8 GB RAM with weight streaming; 8 GB is our realistic floor.",
+      "install": "Download Comfy Desktop for Windows or macOS from https://www.comfy.org/download (portable/manual install for Linux in the docs)",
+      "install_source": "https://github.com/Comfy-Org/ComfyUI"
+    },
+    {
+      "id": "invokeai",
+      "name": "Invoke (Community Edition)",
+      "replaces": [
+        "midjourney",
+        "krea",
+        "adobe-firefly"
+      ],
+      "category": "image",
+      "repo": "invoke-ai/InvokeAI",
+      "license": "Apache-2.0",
+      "min_vram_gb": 8,
+      "min_ram_gb": 16,
+      "apple_silicon": true,
+      "cpu_only": false,
+      "how_close": 7,
+      "note": "Polished canvas app for generating and inpainting with open models; README lists 8 GB VRAM for SDXL, FLUX.2 and Z-Image. Friendlier than ComfyUI. The hosted Invoke service closed after its team joined Adobe; the open-source app continues under community maintainers.",
+      "install": "Download the Invoke Launcher (Windows EXE, macOS Apple Silicon DMG for macOS 14+, Linux AppImage) from the README / https://invoke.ai/start-here/installation/",
+      "install_source": "https://github.com/invoke-ai/InvokeAI#install"
+    },
+    {
+      "id": "upscayl",
+      "name": "Upscayl",
+      "replaces": [
+        "topaz-gigapixel"
+      ],
+      "category": "upscale",
+      "repo": "upscayl/upscayl",
+      "license": "AGPL-3.0",
+      "min_vram_gb": 4,
+      "min_ram_gb": 8,
+      "apple_silicon": true,
+      "cpu_only": false,
+      "how_close": 7,
+      "note": "One-click desktop upscaler (Real-ESRGAN-family models). Great for photos and art; Topaz still wins on faces, heavy noise and fine texture recovery. Needs a Vulkan-capable GPU (many integrated GPUs fail); 4 GB VRAM is our estimate.",
+      "install": "macOS: brew install --cask upscayl (or Mac App Store)  |  Windows/Linux: download from https://upscayl.org/ or GitHub Releases  |  Linux: Flathub org.upscayl.Upscayl",
+      "install_source": "https://github.com/upscayl/upscayl#-installation"
+    },
+    {
+      "id": "rembg",
+      "name": "rembg",
+      "replaces": [
+        "photoroom"
+      ],
+      "category": "background",
+      "repo": "danielgatis/rembg",
+      "license": "MIT",
+      "min_vram_gb": 0,
+      "min_ram_gb": 8,
+      "apple_silicon": true,
+      "cpu_only": true,
+      "how_close": 7,
+      "note": "Background removal from the command line or Python, with strong models like BiRefNet; runs on CPU. Cutouts are comparable; Photoroom adds templates, AI shadows/backgrounds, batch editing and a phone app. No GUI.",
+      "install": "pip install \"rembg[cpu,cli]\"   then: rembg i input.png output.png   (NVIDIA: rembg[gpu,cli])",
+      "install_source": "https://github.com/danielgatis/rembg#installation"
+    },
+    {
+      "id": "wan",
+      "name": "Wan2.2 (TI2V-5B)",
+      "replaces": [
+        "runway",
+        "krea",
+        "higgsfield",
+        "luma",
+        "pika",
+        "adobe-firefly"
+      ],
+      "category": "video",
+      "repo": "Wan-Video/Wan2.2",
+      "license": "Apache-2.0",
+      "min_vram_gb": 8,
+      "min_ram_gb": 32,
+      "apple_silicon": true,
+      "cpu_only": false,
+      "how_close": 5,
+      "note": "Best fully open (Apache-2.0 code and weights) video model for home GPUs: the 5B model makes ~5 s 720p clips from text or an image. ComfyUI docs say it fits 8 GB VRAM with offloading; expect minutes per clip (slow on Mac). Runway is far faster with longer, more controllable shots and editing tools. RAM figure is our estimate.",
+      "install": "Easiest: install ComfyUI and open the Wan2.2 TI2V-5B video template  |  or: git clone https://github.com/Wan-Video/Wan2.2.git && cd Wan2.2 && pip install -r requirements.txt",
+      "install_source": "https://github.com/Wan-Video/Wan2.2",
+      "install_source_extra": "https://docs.comfy.org/tutorials/video/wan/wan2_2"
+    },
+    {
+      "id": "chatterbox",
+      "name": "Chatterbox",
+      "replaces": [
+        "elevenlabs",
+        "descript"
+      ],
+      "category": "voice",
+      "repo": "resemble-ai/chatterbox",
+      "license": "MIT",
+      "min_vram_gb": 4,
+      "min_ram_gb": 8,
+      "apple_silicon": true,
+      "cpu_only": true,
+      "how_close": 7,
+      "note": "Zero-shot voice cloning TTS from a short sample, 23+ languages (Multilingual V3), with a small Nano model for CPU. Sounds close to ElevenLabs for narration; ElevenLabs still leads on emotion control, voice library and dubbing studio. README says the repo is now an archive: no support or updates. VRAM is our estimate.",
+      "install": "pip install chatterbox-tts   (device: cuda, cpu or mps)",
+      "install_source": "https://github.com/resemble-ai/chatterbox#installation"
+    },
+    {
+      "id": "kokoro",
+      "name": "Kokoro",
+      "replaces": [
+        "elevenlabs"
+      ],
+      "category": "voice",
+      "repo": "hexgrad/kokoro",
+      "license": "Apache-2.0",
+      "min_vram_gb": 0,
+      "min_ram_gb": 4,
+      "apple_silicon": true,
+      "cpu_only": true,
+      "how_close": 6,
+      "note": "Tiny 82M-parameter TTS that sounds natural and runs fast on a CPU; several languages and preset voices. No voice cloning, less expressive than ElevenLabs.",
+      "install": "pip install kokoro soundfile   (plus espeak-ng from your OS package manager)",
+      "install_source": "https://github.com/hexgrad/kokoro"
+    },
+    {
+      "id": "ace-step",
+      "name": "ACE-Step 1.5",
+      "replaces": [
+        "suno"
+      ],
+      "category": "music",
+      "repo": "ACE-Music/ACE-Step-1.5",
+      "license": "MIT",
+      "min_vram_gb": 4,
+      "min_ram_gb": 16,
+      "apple_silicon": true,
+      "cpu_only": false,
+      "how_close": 6,
+      "note": "Open music model that writes full songs with vocals and lyrics; README says it runs locally in under 4 GB VRAM (bigger GPUs unlock better models) and supports MPS/ROCm/CPU. Fun and fast, but Suno still sounds more polished on vocals and song structure.",
+      "install": "git clone https://github.com/ACE-Step/ACE-Step-1.5.git && cd ACE-Step-1.5 && uv sync && uv run acestep   (Windows/macOS portable packages linked in the README)",
+      "install_source": "https://github.com/ACE-Music/ACE-Step-1.5"
+    },
+    {
+      "id": "meetily",
+      "name": "Meetily",
+      "replaces": [
+        "otter"
+      ],
+      "category": "transcription",
+      "repo": "Zackriya-Solutions/meetily",
+      "license": "MIT",
+      "min_vram_gb": 0,
+      "min_ram_gb": 8,
+      "apple_silicon": true,
+      "cpu_only": true,
+      "how_close": 7,
+      "note": "Local meeting assistant: records, transcribes live (Whisper) and summarizes with a local Ollama model; audio never leaves your device. Otter has meeting bots that join for you and team sharing; speaker identification is in Meetily's paid PRO, not the free edition. Windows x64 and Apple Silicon apps; Linux builds from source. RAM is our estimate.",
+      "install": "Download the Windows .exe or macOS (Apple Silicon) .dmg installer from GitHub Releases",
+      "install_source": "https://github.com/Zackriya-Solutions/meetily#installation"
+    },
+    {
+      "id": "buzz",
+      "name": "Buzz",
+      "replaces": [
+        "otter",
+        "descript"
+      ],
+      "category": "transcription",
+      "repo": "chidiwilliams/buzz",
+      "license": "MIT",
+      "min_vram_gb": 0,
+      "min_ram_gb": 8,
+      "apple_silicon": true,
+      "cpu_only": true,
+      "how_close": 7,
+      "note": "Desktop app that transcribes and translates audio/video files offline with Whisper. Transcripts are as good as Otter's; no live meeting capture, summaries or sharing. Mac version now needs Apple Silicon.",
+      "install": "Linux: flatpak install flathub io.github.chidiwilliams.Buzz (or Snap)  |  Windows/macOS: installers from the project's SourceForge page linked in the README (Windows build is unsigned)",
+      "install_source": "https://github.com/chidiwilliams/buzz#installation"
+    },
+    {
+      "id": "languagetool",
+      "name": "LanguageTool (self-hosted)",
+      "replaces": [
+        "grammarly"
+      ],
+      "category": "writing",
+      "repo": "languagetool-org/languagetool",
+      "license": "LGPL-2.1",
+      "min_vram_gb": 0,
+      "min_ram_gb": 4,
+      "apple_silicon": true,
+      "cpu_only": true,
+      "how_close": 6,
+      "note": "Grammar and style checker for 30+ languages that you can run as a local server and use from the LanguageTool browser extension. Catches most errors; no AI rewrite/tone features like Grammarly Pro. Optional 16 GB n-gram data improves accuracy.",
+      "install": "Download https://languagetool.org/download/LanguageTool-stable.zip, unzip, then: java -cp languagetool-server.jar org.languagetool.server.HTTPServer --port 8081 --allow-origin   (needs Java)",
+      "install_source": "https://dev.languagetool.org/http-server"
+    },
+    {
+      "id": "harper",
+      "name": "Harper",
+      "replaces": [
+        "grammarly"
+      ],
+      "category": "writing",
+      "repo": "Automattic/harper",
+      "license": "Apache-2.0",
+      "min_vram_gb": 0,
+      "min_ram_gb": 2,
+      "apple_silicon": true,
+      "cpu_only": true,
+      "how_close": 5,
+      "note": "Fast, fully private English grammar checker (by Automattic) as a Chrome/Firefox extension, desktop app and editor plugins. English only, grammar and spelling only; no AI rewriting.",
+      "install": "Install the Harper extension for Chrome or Firefox (or Harper Desktop / VS Code / Obsidian plugin) from https://writewithharper.com",
+      "install_source": "https://writewithharper.com/docs/integrations/chrome-extension"
+    },
+    {
+      "id": "kdenlive",
+      "name": "Kdenlive",
+      "replaces": [
+        "descript"
+      ],
+      "category": "editing",
+      "repo": "KDE/kdenlive",
+      "license": "GPL-3.0",
+      "min_vram_gb": 0,
+      "min_ram_gb": 8,
+      "apple_silicon": true,
+      "cpu_only": true,
+      "how_close": 5,
+      "note": "Full open-source video editor with Whisper speech-to-text subtitles and a Speech Editor for cutting by transcript. Descript's edit-by-text, filler-word removal, Studio Sound and Overdub are smoother and more automatic. GitHub repo is a mirror of KDE's GitLab.",
+      "install": "Download for Windows, macOS (Apple Silicon arm64 DMG) or Linux (AppImage/Flatpak) from https://kdenlive.org/download/",
+      "install_source": "https://kdenlive.org/download/"
+    }
+  ]
+}

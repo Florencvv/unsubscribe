@@ -1,0 +1,15 @@
+# local QA screenshots
+qa/
+# python
+__pycache__/
+*.pyc
+.venv/
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+# secrets never belong here
+.env
+*.log

@@ -1,0 +1,47 @@
+{
+  "_sample": true,
+  "_note": "SAMPLE DATA - placeholder entries and prices for building the site. Replaced by data/tools.json once the researched data exists. Do not publish as facts.",
+  "updated": "2026-12-11",
+  "currency": "USD",
+  "categories": [
+    { "id": "chat", "title": "Chat assistant" },
+    { "id": "search", "title": "AI search" },
+    { "id": "image", "title": "Image generation" },
+    { "id": "code", "title": "Coding assistant" },
+    { "id": "voice", "title": "Voice and text-to-speech" },
+    { "id": "transcription", "title": "Transcription" },
+    { "id": "music", "title": "Music generation" },
+    { "id": "video", "title": "Video generation" },
+    { "id": "writing", "title": "Writing and grammar" }
+  ],
+  "paid": [
+    { "id": "chatgpt-plus", "name": "ChatGPT Plus", "plan": "Plus", "usd_month": 20, "category": "chat", "price_source": "https://openai.com/chatgpt/pricing/", "price_checked": "2026-12-11" },
+    { "id": "claude-pro", "name": "Claude Pro", "plan": "Pro", "usd_month": 20, "category": "chat", "price_source": "https://claude.com/pricing", "price_checked": "2026-12-11" },
+    { "id": "google-ai-pro", "name": "Google AI Pro", "plan": "Pro", "usd_month": 19.99, "category": "chat", "price_source": "https://one.google.com/about/ai-premium", "price_checked": "2026-12-11" },
+    { "id": "perplexity-pro", "name": "Perplexity Pro", "plan": "Pro", "usd_month": 20, "category": "search", "price_source": "https://www.perplexity.ai/pro", "price_checked": "2026-12-11" },
+    { "id": "midjourney", "name": "Midjourney", "plan": "Standard", "usd_month": 30, "category": "image", "price_source": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans", "price_checked": "2026-12-11" },
+    { "id": "github-copilot", "name": "GitHub Copilot", "plan": "Pro", "usd_month": 10, "category": "code", "price_source": "https://github.com/features/copilot/plans", "price_checked": "2026-12-11" },
+    { "id": "cursor", "name": "Cursor", "plan": "Pro", "usd_month": 20, "category": "code", "price_source": "https://cursor.com/pricing", "price_checked": "2026-12-11" },
+    { "id": "elevenlabs", "name": "ElevenLabs", "plan": "Creator", "usd_month": 22, "category": "voice", "price_source": "https://elevenlabs.io/pricing", "price_checked": "2026-12-11" },
+    { "id": "otter", "name": "Otter.ai", "plan": "Pro", "usd_month": 16.99, "category": "transcription", "price_source": "https://otter.ai/pricing", "price_checked": "2026-12-11" },
+    { "id": "suno", "name": "Suno", "plan": "Pro", "usd_month": 10, "category": "music", "price_source": "https://suno.com/pricing", "price_checked": "2026-12-11" },
+    { "id": "runway", "name": "Runway", "plan": "Standard", "usd_month": 15, "category": "video", "price_source": "https://runwayml.com/pricing", "price_checked": "2026-12-11" },
+    { "id": "grammarly", "name": "Grammarly", "plan": "Pro", "usd_month": 30, "category": "writing", "price_source": "https://www.grammarly.com/plans", "price_checked": "2026-12-11" }
+  ],
+  "free": [
+    { "id": "ollama", "name": "Ollama", "replaces": ["chatgpt-plus", "claude-pro", "google-ai-pro"], "category": "chat", "repo": "ollama/ollama", "license": "MIT", "min_vram_gb": 8, "apple_silicon": true, "cpu_only": true, "how_close": 7, "note": "SAMPLE: great for everyday chat; the biggest cloud models still win on hard reasoning.", "install": "curl -fsSL https://ollama.com/install.sh | sh", "install_source": "https://github.com/ollama/ollama#readme" },
+    { "id": "open-webui", "name": "Open WebUI", "replaces": ["chatgpt-plus", "claude-pro", "google-ai-pro"], "category": "chat", "repo": "open-webui/open-webui", "license": "BSD-3-Clause", "min_vram_gb": 8, "apple_silicon": true, "cpu_only": true, "how_close": 8, "note": "SAMPLE: the familiar chat window on top of your local models.", "install": "pip install open-webui && open-webui serve", "install_source": "https://github.com/open-webui/open-webui#readme" },
+    { "id": "jan", "name": "Jan", "replaces": ["chatgpt-plus", "claude-pro"], "category": "chat", "repo": "janhq/jan", "license": "Apache-2.0", "min_vram_gb": 6, "apple_silicon": true, "cpu_only": true, "how_close": 7, "note": "SAMPLE: a desktop app, no terminal needed.", "install": "Download the desktop app from the project's releases page", "install_source": "https://github.com/janhq/jan#readme" },
+    { "id": "perplexica", "name": "Perplexica", "replaces": ["perplexity-pro"], "category": "search", "repo": "ItzCrazyKns/Perplexica", "license": "MIT", "min_vram_gb": 8, "apple_silicon": true, "cpu_only": false, "how_close": 6, "note": "SAMPLE: answers with sources; setup takes Docker.", "install": "docker compose up -d", "install_source": "https://github.com/ItzCrazyKns/Perplexica#readme" },
+    { "id": "flux-schnell", "name": "FLUX.1 [schnell]", "replaces": ["midjourney"], "category": "image", "repo": "black-forest-labs/flux", "license": "Apache-2.0", "min_vram_gb": 12, "apple_silicon": true, "cpu_only": false, "how_close": 8, "note": "SAMPLE: sharp images and readable text; less house style than Midjourney.", "install": "pip install -e \".[all]\"", "install_source": "https://github.com/black-forest-labs/flux#readme" },
+    { "id": "comfyui", "name": "ComfyUI", "replaces": ["midjourney"], "category": "image", "repo": "comfyanonymous/ComfyUI", "license": "GPL-3.0", "min_vram_gb": 8, "apple_silicon": true, "cpu_only": false, "how_close": 8, "note": "SAMPLE: node editor that runs most open image models.", "install": "Download the desktop app or follow the manual install", "install_source": "https://github.com/comfyanonymous/ComfyUI#installing" },
+    { "id": "continue", "name": "Continue", "replaces": ["github-copilot", "cursor"], "category": "code", "repo": "continuedev/continue", "license": "Apache-2.0", "min_vram_gb": 8, "apple_silicon": true, "cpu_only": false, "how_close": 7, "note": "SAMPLE: autocomplete and chat inside VS Code with a local model.", "install": "Install \"Continue\" from the VS Code marketplace", "install_source": "https://github.com/continuedev/continue#readme" },
+    { "id": "aider", "name": "Aider", "replaces": ["cursor"], "category": "code", "repo": "Aider-AI/aider", "license": "Apache-2.0", "min_vram_gb": 16, "apple_silicon": true, "cpu_only": false, "how_close": 6, "note": "SAMPLE: edits your repo from the terminal; best with a 30B+ model.", "install": "python -m pip install aider-install && aider-install", "install_source": "https://github.com/Aider-AI/aider#readme" },
+    { "id": "kokoro", "name": "Kokoro", "replaces": ["elevenlabs"], "category": "voice", "repo": "hexgrad/kokoro", "license": "Apache-2.0", "min_vram_gb": 2, "apple_silicon": true, "cpu_only": true, "how_close": 7, "note": "SAMPLE: tiny, fast, natural voices; no voice cloning.", "install": "pip install kokoro soundfile", "install_source": "https://github.com/hexgrad/kokoro#readme" },
+    { "id": "chatterbox", "name": "Chatterbox", "replaces": ["elevenlabs"], "category": "voice", "repo": "resemble-ai/chatterbox", "license": "MIT", "min_vram_gb": 8, "apple_silicon": true, "cpu_only": false, "how_close": 8, "note": "SAMPLE: clones a voice from a short clip.", "install": "pip install chatterbox-tts", "install_source": "https://github.com/resemble-ai/chatterbox#readme" },
+    { "id": "whisper-cpp", "name": "whisper.cpp", "replaces": ["otter"], "category": "transcription", "repo": "ggml-org/whisper.cpp", "license": "MIT", "min_vram_gb": 0, "apple_silicon": true, "cpu_only": true, "how_close": 8, "note": "SAMPLE: accurate transcripts on a laptop CPU; no meeting bot.", "install": "git clone https://github.com/ggml-org/whisper.cpp && cd whisper.cpp && cmake -B build && cmake --build build", "install_source": "https://github.com/ggml-org/whisper.cpp#quick-start" },
+    { "id": "ace-step", "name": "ACE-Step", "replaces": ["suno"], "category": "music", "repo": "ace-step/ACE-Step", "license": "Apache-2.0", "min_vram_gb": 12, "apple_silicon": true, "cpu_only": false, "how_close": 6, "note": "SAMPLE: full songs with vocals; mixes less polished than Suno.", "install": "pip install -e .", "install_source": "https://github.com/ace-step/ACE-Step#readme" },
+    { "id": "wan", "name": "Wan", "replaces": ["runway"], "category": "video", "repo": "Wan-Video/Wan2.1", "license": "Apache-2.0", "min_vram_gb": 8, "apple_silicon": false, "cpu_only": false, "how_close": 6, "note": "SAMPLE: short clips on a gaming GPU; slow, but yours.", "install": "pip install -r requirements.txt", "install_source": "https://github.com/Wan-Video/Wan2.1#readme" },
+    { "id": "languagetool", "name": "LanguageTool", "replaces": ["grammarly"], "category": "writing", "repo": "languagetool-org/languagetool", "license": "LGPL-2.1", "min_vram_gb": 0, "apple_silicon": true, "cpu_only": true, "how_close": 7, "note": "SAMPLE: grammar and style checks in 30+ languages, self-hosted.", "install": "java -cp languagetool-server.jar org.languagetool.server.HTTPServer --port 8081", "install_source": "https://github.com/languagetool-org/languagetool#readme" }
+  ]
+}
